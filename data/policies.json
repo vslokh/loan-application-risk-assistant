@@ -1,0 +1,44 @@
+[
+  {
+    "id": "POL-ELIG-001",
+    "category": "eligibility",
+    "title": "General Loan Eligibility Criteria",
+    "content": "Applicant must be between 21 and 65 years of age at loan maturity. Minimum monthly net income must be INR 35,000 for Personal Loans, INR 60,000 for Home Loans, and INR 40,000 for Auto Loans. Minimum credit score (CIBIL) is 680 for Personal/Auto loans and 700 for Home Loans. Maximum Debt-to-Income (DTI / FOIR) ratio must not exceed 50% of net monthly income."
+  },
+  {
+    "id": "POL-ELIG-002",
+    "category": "eligibility",
+    "title": "Employment Stability Rules",
+    "content": "Salaried applicants must have at least 2 years of total work experience and 6 months with the current employer. Self-employed applicants must show at least 3 years of business continuity and audited financials for the last 2 financial years."
+  },
+  {
+    "id": "POL-DOC-001",
+    "category": "documents",
+    "title": "Required Documents - Personal Loan",
+    "content": "Mandatory documents: government_id (PAN/Aadhaar), address_proof, salary_slips_3m (last 3 months), bank_statements_6m (last 6 months), and credit_report."
+  },
+  {
+    "id": "POL-DOC-002",
+    "category": "documents",
+    "title": "Required Documents - Home Loan",
+    "content": "Mandatory documents: government_id (PAN/Aadhaar), address_proof, salary_slips_3m, bank_statements_6m, form_16_or_itr_2y, property_documents, and credit_report."
+  },
+  {
+    "id": "POL-DOC-003",
+    "category": "documents",
+    "title": "Required Documents - Auto Loan",
+    "content": "Mandatory documents: government_id (PAN/Aadhaar), address_proof, salary_slips_3m, bank_statements_6m, vehicle_proforma_invoice, and credit_report."
+  },
+  {
+    "id": "POL-RATE-001",
+    "category": "rates_emi",
+    "title": "Interest Rates and Tenure Bands",
+    "content": "Home Loan: 8.50% p.a. (tenure 5 to 30 years). Auto Loan: 9.25% p.a. (tenure 1 to 7 years). Personal Loan: 11.50% p.a. (tenure 1 to 5 years). Applicants with credit score >= 760 receive a 0.25% preferential rate discount. EMI is calculated using standard reducing balance formula: EMI = P * r * (1+r)^n / ((1+r)^n - 1)."
+  },
+  {
+    "id": "POL-GOV-001",
+    "category": "governance",
+    "title": "Human-in-the-Loop Governance Policy",
+    "content": "The AI Risk Assistant is strictly advisory. It must never issue a final legally binding loan approval or rejection independently. Every eligible application must be routed to a certified human loan officer for final sign-off."
+  }
+]
